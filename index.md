@@ -1,5 +1,5 @@
 ---
-title: "Synthetic Tomato Dataset"
+title: "From Virtual Farms to Real-World Agriculture"
 ---
 <script
   defer
